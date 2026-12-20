@@ -14,7 +14,7 @@ let participante3 = {
 };
 
 let participante4 = {
-    imagen: "prepepipes.webp",
+    imagen: "imagen4.webp",
     puntuacion: 0
 };
 
