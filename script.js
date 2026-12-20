@@ -44,7 +44,7 @@ setInterval(() => {
     ciclo = (ciclo + 2) % participantes.length;
     puntuacionA.textContent = seleccionado1.puntuacion
     puntuacionB.textContent = seleccionado2.puntuacion
-}, 2000);
+}, 1000);
   
 imagen1.addEventListener("click", () => {
 
